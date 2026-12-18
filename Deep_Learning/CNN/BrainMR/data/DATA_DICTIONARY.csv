@@ -1,0 +1,55 @@
+file,column,type,description
+image_metadata.csv,image_id,string,<dataset>/<path inside the dataset>
+image_metadata.csv,dataset,string,"msoud, sartaj, br35h, navoneel or figshare"
+image_metadata.csv,split,string,Original split or folder (training/testing; br35h and navoneel folder path; figshare all)
+image_metadata.csv,class_dir,string,Original folder name
+image_metadata.csv,label,string,"glioma, meningioma, pituitary, notumor, tumor_unspecified (Br35H/Navoneel yes) or unlabelled"
+image_metadata.csv,patient_id,string,figshare patient ID (figshare rows only)
+image_metadata.csv,file_bytes,integer,File size
+image_metadata.csv,format,string,Image format
+image_metadata.csv,color_mode,string,Pillow mode
+image_metadata.csv,width,integer,Width
+image_metadata.csv,height,integer,Height
+image_metadata.csv,md5_file,string,MD5 of file bytes (empty for figshare)
+image_metadata.csv,md5_pixels,string,MD5 of grayscale pixels + size
+image_metadata.csv,md5_pixels_64,string,MD5 of 64x64 thumbnail
+image_metadata.csv,phash,string,Perceptual hash
+image_metadata.csv,dhash,string,Difference hash
+image_metadata.csv,mean_intensity,number,Mean intensity
+image_metadata.csv,std_intensity,number,Intensity SD
+image_metadata.csv,laplacian_var,number,Sharpness
+image_metadata.csv,dark_fraction,number,Share of pixels < 10
+image_metadata.csv,read_error,string,Empty when read correctly
+image_metadata.csv,group_exact,integer,"Duplicate group, exact tier"
+image_metadata.csv,has_dup_exact,boolean,Group size > 1
+image_metadata.csv,group_phash4,integer,"Duplicate group, pHash <= 4 tier"
+image_metadata.csv,has_dup_phash4,boolean,Group size > 1
+image_metadata.csv,group_phash6,integer,"Duplicate group, pHash <= 6 tier"
+image_metadata.csv,has_dup_phash6,boolean,Group size > 1
+image_metadata.csv,matched_figshare_patient,string,figshare patient(s) in the image's pHash <= 4 group
+image_metadata.csv,matched_figshare_label,string,figshare label(s) in the group
+image_metadata.csv,msoud_provenance,string,Msoud rows: first matching source
+image_metadata.csv,leak_train_test,boolean,"Duplicate in the other split of its own dataset (Msoud, SARTAJ)"
+image_metadata.csv,in_both_datasets,boolean,Msoud/SARTAJ image with a duplicate in the other of the two
+image_metadata.csv,sartaj_in_msoud_training,boolean,SARTAJ image found in Msoud Training
+image_metadata.csv,label_conflict,boolean,A duplicate carries an incompatible label
+image_metadata.csv,clean_test_original,boolean,Original Testing image without an image duplicate in Training
+image_metadata.csv,patient_in_training,boolean,Traced figshare patient also appears in the dataset's Training split
+image_metadata.csv,clean_test_patient_level,boolean,clean_test_original and not patient_in_training
+image_metadata.csv,leakfree_group,integer,Union of duplicate groups and traced patients
+image_metadata.csv,recommended_split,string,"train/validation/test, 80/10/10 by leakfree_group, stratified by label, seed 42"
+duplicate_pairs.csv,pair_id,integer,Row id
+duplicate_pairs.csv,match_type,string,"exact_file, exact_pixels, exact_64px, near_phash"
+duplicate_pairs.csv,phash_distance,integer,Hamming distance
+duplicate_pairs.csv,tier,string,"exact, near_high (pHash<=4 or 64px), near_possible (pHash 5-6)"
+duplicate_pairs.csv,image_id_a / image_id_b,string,The two images
+duplicate_pairs.csv,dataset_a / dataset_b,string,Datasets
+duplicate_pairs.csv,split_a / split_b,string,Splits
+duplicate_pairs.csv,label_a / label_b,string,Labels
+duplicate_pairs.csv,patient_id_a / patient_id_b,string,figshare patient IDs
+duplicate_pairs.csv,labels_compatible,boolean,Labels can describe the same image
+duplicate_pairs.csv,same_dataset,boolean,Same dataset
+duplicate_pairs.csv,same_split,boolean,Same split
+duplicate_pairs.csv,same_label,boolean,Identical labels
+duplicate_pairs.csv,relation,string,Human-readable relation
+duplicate_pairs.csv,same_patient_figshare,boolean,Within-figshare pairs: same patient

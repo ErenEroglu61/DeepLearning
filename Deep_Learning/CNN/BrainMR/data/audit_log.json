@@ -1,0 +1,95 @@
+{
+ "images": 17895,
+ "by_dataset": {
+  "msoud": 7200,
+  "br35h": 3861,
+  "sartaj": 3264,
+  "figshare": 3064,
+  "navoneel": 506
+ },
+ "pairs": 58689,
+ "pairs_by_tier": {
+  "near_high": 35878,
+  "near_possible": 14472,
+  "exact": 8339
+ },
+ "figshare_patients": 233,
+ "overlap": {
+  "msoud": {
+   "msoud": 49.68,
+   "sartaj": 84.71,
+   "br35h": 44.0,
+   "navoneel": 49.01,
+   "figshare": 62.01
+  },
+  "sartaj": {
+   "msoud": 41.17,
+   "sartaj": 45.68,
+   "br35h": 15.88,
+   "navoneel": 39.53,
+   "figshare": 78.3
+  },
+  "br35h": {
+   "msoud": 24.56,
+   "sartaj": 13.69,
+   "br35h": 92.44,
+   "navoneel": 99.21,
+   "figshare": 0.85
+  },
+  "navoneel": {
+   "msoud": 7.5,
+   "sartaj": 3.43,
+   "br35h": 23.59,
+   "navoneel": 100.0,
+   "figshare": 0.0
+  },
+  "figshare": {
+   "msoud": 25.68,
+   "sartaj": 72.0,
+   "br35h": 0.1,
+   "navoneel": 0.0,
+   "figshare": 33.55
+  }
+ },
+ "msoud_provenance_total": {
+  "not found in the four other datasets": 3169,
+  "figshare": 1849,
+  "sartaj": 1116,
+  "br35h": 1066
+ },
+ "patient_leakage": [
+  {
+   "dataset": "msoud",
+   "testing_images": 1600,
+   "testing_images_traced_to_figshare": 218,
+   "traced_patients_in_testing": 136,
+   "testing_images_whose_patient_is_in_training": 211,
+   "of_which_not_image_duplicates": 141,
+   "share_of_traced_testing_images_with_patient_in_training_pct": 96.79
+  },
+  {
+   "dataset": "sartaj",
+   "testing_images": 394,
+   "testing_images_traced_to_figshare": 30,
+   "traced_patients_in_testing": 22,
+   "testing_images_whose_patient_is_in_training": 30,
+   "of_which_not_image_duplicates": 3,
+   "share_of_traced_testing_images_with_patient_in_training_pct": 100.0
+  }
+ ],
+ "figshare_calibration": {
+  "exact": {
+   "pairs": 0,
+   "same_patient_share": null
+  },
+  "near_high": {
+   "pairs": 728,
+   "same_patient_share": 0.894
+  },
+  "near_possible": {
+   "pairs": 1228,
+   "same_patient_share": 0.672
+  }
+ },
+ "seconds": 532
+}

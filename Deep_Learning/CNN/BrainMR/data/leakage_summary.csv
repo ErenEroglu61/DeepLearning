@@ -1,0 +1,80 @@
+tier,metric,description,value
+exact,duplicate_pairs,Duplicate pairs,8339.0
+exact,distinct_images_all,Distinct images across all five datasets,11991.0
+exact,msoud_images,Images in msoud,7200.0
+exact,msoud_distinct,Distinct images within msoud,6878.0
+exact,msoud_testing_leaked,msoud Testing images with a duplicate in msoud Training,114.0
+exact,msoud_testing_leaked_pct,Share of msoud Testing images with a duplicate in msoud Training (%),7.12
+exact,msoud_testing_images_leaked,v1 name of msoud_testing_leaked,114.0
+exact,msoud_testing_images_leaked_pct,v1 name of msoud_testing_leaked_pct,7.12
+exact,msoud_label_conflicts,msoud images whose duplicate (any dataset) has an incompatible label,0.0
+exact,sartaj_images,Images in sartaj,3264.0
+exact,sartaj_distinct,Distinct images within sartaj,2870.0
+exact,sartaj_testing_leaked,sartaj Testing images with a duplicate in sartaj Training,251.0
+exact,sartaj_testing_leaked_pct,Share of sartaj Testing images with a duplicate in sartaj Training (%),63.71
+exact,sartaj_testing_images_leaked,v1 name of sartaj_testing_leaked,251.0
+exact,sartaj_testing_images_leaked_pct,v1 name of sartaj_testing_leaked_pct,63.71
+exact,sartaj_label_conflicts,sartaj images whose duplicate (any dataset) has an incompatible label,0.0
+exact,br35h_images,Images in br35h,3861.0
+exact,br35h_distinct,Distinct images within br35h,3042.0
+exact,br35h_label_conflicts,br35h images whose duplicate (any dataset) has an incompatible label,0.0
+exact,navoneel_images,Images in navoneel,506.0
+exact,navoneel_distinct,Distinct images within navoneel,228.0
+exact,navoneel_label_conflicts,navoneel images whose duplicate (any dataset) has an incompatible label,0.0
+exact,figshare_images,Images in figshare,3064.0
+exact,figshare_distinct,Distinct images within figshare,3064.0
+exact,figshare_label_conflicts,figshare images whose duplicate (any dataset) has an incompatible label,0.0
+phash4,duplicate_pairs,Duplicate pairs,44217.0
+phash4,distinct_images_all,Distinct images across all five datasets,6352.0
+phash4,msoud_images,Images in msoud,7200.0
+phash4,msoud_distinct,Distinct images within msoud,4731.0
+phash4,msoud_testing_leaked,msoud Testing images with a duplicate in msoud Training,714.0
+phash4,msoud_testing_leaked_pct,Share of msoud Testing images with a duplicate in msoud Training (%),44.62
+phash4,msoud_testing_images_leaked,v1 name of msoud_testing_leaked,714.0
+phash4,msoud_testing_images_leaked_pct,v1 name of msoud_testing_leaked_pct,44.62
+phash4,msoud_label_conflicts,msoud images whose duplicate (any dataset) has an incompatible label,103.0
+phash4,sartaj_images,Images in sartaj,3264.0
+phash4,sartaj_distinct,Distinct images within sartaj,2333.0
+phash4,sartaj_testing_leaked,sartaj Testing images with a duplicate in sartaj Training,262.0
+phash4,sartaj_testing_leaked_pct,Share of sartaj Testing images with a duplicate in sartaj Training (%),66.5
+phash4,sartaj_testing_images_leaked,v1 name of sartaj_testing_leaked,262.0
+phash4,sartaj_testing_images_leaked_pct,v1 name of sartaj_testing_leaked_pct,66.5
+phash4,sartaj_label_conflicts,sartaj images whose duplicate (any dataset) has an incompatible label,64.0
+phash4,br35h_images,Images in br35h,3861.0
+phash4,br35h_distinct,Distinct images within br35h,1095.0
+phash4,br35h_label_conflicts,br35h images whose duplicate (any dataset) has an incompatible label,1.0
+phash4,navoneel_images,Images in navoneel,506.0
+phash4,navoneel_distinct,Distinct images within navoneel,204.0
+phash4,navoneel_label_conflicts,navoneel images whose duplicate (any dataset) has an incompatible label,0.0
+phash4,figshare_images,Images in figshare,3064.0
+phash4,figshare_distinct,Distinct images within figshare,2418.0
+phash4,figshare_label_conflicts,figshare images whose duplicate (any dataset) has an incompatible label,48.0
+phash6,duplicate_pairs,Duplicate pairs,58689.0
+phash6,distinct_images_all,Distinct images across all five datasets,4438.0
+phash6,msoud_images,Images in msoud,7200.0
+phash6,msoud_distinct,Distinct images within msoud,3320.0
+phash6,msoud_testing_leaked,msoud Testing images with a duplicate in msoud Training,981.0
+phash6,msoud_testing_leaked_pct,Share of msoud Testing images with a duplicate in msoud Training (%),61.31
+phash6,msoud_testing_images_leaked,v1 name of msoud_testing_leaked,981.0
+phash6,msoud_testing_images_leaked_pct,v1 name of msoud_testing_leaked_pct,61.31
+phash6,msoud_label_conflicts,msoud images whose duplicate (any dataset) has an incompatible label,499.0
+phash6,sartaj_images,Images in sartaj,3264.0
+phash6,sartaj_distinct,Distinct images within sartaj,1710.0
+phash6,sartaj_testing_leaked,sartaj Testing images with a duplicate in sartaj Training,271.0
+phash6,sartaj_testing_leaked_pct,Share of sartaj Testing images with a duplicate in sartaj Training (%),68.78
+phash6,sartaj_testing_images_leaked,v1 name of sartaj_testing_leaked,271.0
+phash6,sartaj_testing_images_leaked_pct,v1 name of sartaj_testing_leaked_pct,68.78
+phash6,sartaj_label_conflicts,sartaj images whose duplicate (any dataset) has an incompatible label,256.0
+phash6,br35h_images,Images in br35h,3861.0
+phash6,br35h_distinct,Distinct images within br35h,918.0
+phash6,br35h_label_conflicts,br35h images whose duplicate (any dataset) has an incompatible label,28.0
+phash6,navoneel_images,Images in navoneel,506.0
+phash6,navoneel_distinct,Distinct images within navoneel,199.0
+phash6,navoneel_label_conflicts,navoneel images whose duplicate (any dataset) has an incompatible label,6.0
+phash6,figshare_images,Images in figshare,3064.0
+phash6,figshare_distinct,Distinct images within figshare,1592.0
+phash6,figshare_label_conflicts,figshare images whose duplicate (any dataset) has an incompatible label,272.0
+phash4,sartaj_images_also_in_msoud_pct,Share of SARTAJ images found in Msoud (%),84.34
+phash4,sartaj_images_in_msoud_training_pct,Share of SARTAJ images found in Msoud Training (%),76.13
+phash4,sartaj_testing_images_in_msoud_training_pct,Share of SARTAJ Testing images found in Msoud Training (%),72.08
+phash4,msoud_clean_test_patient_level,Msoud Testing images with no image duplicate and no traced patient in Training,745.0

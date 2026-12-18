@@ -1,0 +1,23 @@
+split,label,provenance,images
+testing,glioma,figshare,99
+testing,glioma,not found in the four other datasets,225
+testing,glioma,sartaj,76
+testing,meningioma,figshare,40
+testing,meningioma,not found in the four other datasets,242
+testing,meningioma,sartaj,118
+testing,notumor,br35h,341
+testing,notumor,sartaj,59
+testing,pituitary,figshare,79
+testing,pituitary,not found in the four other datasets,321
+training,glioma,figshare,240
+training,glioma,not found in the four other datasets,1159
+training,glioma,sartaj,1
+training,meningioma,figshare,648
+training,meningioma,not found in the four other datasets,618
+training,meningioma,sartaj,134
+training,notumor,br35h,725
+training,notumor,figshare,3
+training,notumor,sartaj,672
+training,pituitary,figshare,740
+training,pituitary,not found in the four other datasets,604
+training,pituitary,sartaj,56
